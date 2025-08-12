@@ -43,9 +43,9 @@ const Cart = () => {
                   >
                     <img src={item.image} alt="food img" />
                     <p>{item.name}</p>
-                    <p>Rs{item.price}</p>
+                    <p>Rs {item.price}</p>
                     <p>{cartItems[item._id]}</p>
-                    <p>Rs{item.price * cartItems[item._id]}</p>
+                    <p>Rs {item.price * cartItems[item._id]}</p>
                     <p
                       className="Remove"
                       onClick={() => removeFromCart(item._id)}
@@ -69,18 +69,18 @@ const Cart = () => {
           <div>
             <div className="cart-total-details">
               <p>Subtotal</p>
-              <p>${getTotalCartAmount()}</p>
-            </div>
+              <p>Rs {getTotalCartAmount()}</p>
+            </div> 
             <hr />
             <div className="cart-total-details">
               <p>Delivery Free</p>
-              <p>Rs{getTotalCartAmount() === 0 ? 0 : deliveryFee}</p>
+              <p>Rs {getTotalCartAmount() === 0 ? 0 : deliveryFee}</p>
             </div>
             <hr />
             <div className="cart-total-details">
               <b>Total</b>
               <b>
-                $
+                Rs 
                 {getTotalCartAmount() === 0
                   ? 0
                   : getTotalCartAmount() + deliveryFee}
